@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T01:43:06+00:00",
+  "asOf": "2026-12-31T20:22:45+00:00",
   "delayed": true,
   "source": "Yahoo Finance (delayed)",
   "failed": [
@@ -7,8 +7,8 @@
   ],
   "quotes": {
     "SPY": {
-      "price": 729.61,
-      "prevClose": 728.7,
+      "price": 723.47,
+      "prevClose": 734.44,
       "src": "yahoo"
     }
   }
